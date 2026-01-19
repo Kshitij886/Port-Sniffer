@@ -20,7 +20,7 @@ impl Arguments {
         }
         let f = args[1].clone();
         if let Ok(ipaddr) = IpAddr::from_str(&f) {
-            return Ok(Arguments { flag: String::from(""), ipaddr, threads: 4 });
+            return Ok(Arguments { flag: "".to_string(), ipaddr, threads: 4 });
         } else {
             let flag = args[1].clone();
             if flag.contains("-h") || (flag.contains("-help") && args.len() == 2) {
